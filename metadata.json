@@ -1,0 +1,7 @@
+{
+  "name": "PoultryPro POS",
+  "description": "Professional Point of Sale system tailored for poultry slaughterhouses, featuring QRIS payment integration and livestock inventory tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
